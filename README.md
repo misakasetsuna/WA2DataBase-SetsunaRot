@@ -1,6 +1,14 @@
-# WA2 脱敏归档总览
+# 总览
 
 本目录为《白色相簿2》（小木曾雪菜）AI 角色扮演与日记系统的全栈工程归档，包含从原始语料、只读知识库、Node.js/TypeScript 服务端到 Android 客户端的完整链路。
+
+- 代码：Gemini Neon
+- 其他：我
+
+> 不会安装请交给AI
+> 如果主大脑需要用Gemini，则需要租一个墙外的服务器。
+> 如果想要24小时对话，则需要租一个国内的服务器。
+> 所有源码已给出，可自行魔改。
 
 ## 目录结构
 
@@ -26,10 +34,29 @@ dsh-wa2-qq-rp (Bot 网关 + 记忆/日记引擎 + HTTPS Web/API)
 yukisai-app (Android 客户端)
 ```
 
-## 脱敏与使用提示
+## 知识库使用示例
 
-- `wa2-kb`、`dsh-wa2-qq-rp`、`yukisai-app` 三个代码仓已完成脱敏归档：已移除真实 API 密钥（`.env`）、Android 发布签名私钥（`keystore/` 与 `keystore.properties`）、真实服务器 IP 与自定义端口、个人账号 ID、本机绝对路径、构建缓存以及阶段开发日志。
-- 若需在本地或服务器重新运行对应项目，请分别参考各子目录中的占位模板完成配置：
-  - `wa2-kb/.env.example`（在线标注与 Embedding API 密钥）
-  - `dsh-wa2-qq-rp/config.example.yaml` 与 `config.yaml`（QQ 号、后端模型密钥环境变量、OneBot/Web 令牌）
-  - `yukisai-app/keystore.properties.example`（Android Release 签名配置）
+<p><img src="./docs/images/kb-usage-1.png" alt="知识库使用示例 1" width="820"></p>
+<p><img src="./docs/images/kb-usage-2.png" alt="知识库使用示例 2" width="820"></p>
+<p><img src="./docs/images/kb-usage-3.png" alt="知识库使用示例 3" width="820"></p>
+
+## 网页控制台展示
+
+<p><img src="./docs/images/web-console-1.png" alt="网页控制台 1" width="820"></p>
+<p><img src="./docs/images/web-console-2.png" alt="网页控制台 2" width="820"></p>
+<p><img src="./docs/images/web-console-3.png" alt="网页控制台 3" width="820"></p>
+<p><img src="./docs/images/web-console-4.png" alt="网页控制台 4" width="820"></p>
+
+## APP 展示
+
+<p>
+  <img src="./docs/images/app-1.jpeg" alt="APP 1" width="180">
+  <img src="./docs/images/app-2.jpeg" alt="APP 2" width="180">
+  <img src="./docs/images/app-3.jpeg" alt="APP 3" width="180">
+  <img src="./docs/images/app-4.jpeg" alt="APP 4" width="180">
+</p>
+<p>
+  <img src="./docs/images/app-5.jpeg" alt="APP 5" width="180">
+  <img src="./docs/images/app-6.jpeg" alt="APP 6" width="180">
+  <img src="./docs/images/app-7.jpeg" alt="APP 7" width="180">
+</p>
