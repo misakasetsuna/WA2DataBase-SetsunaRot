@@ -1,0 +1,655 @@
+{
+  "characters_by_dialogue_count": [
+    {
+      "name": "春希",
+      "dialogue_count": 16146,
+      "aliases": [
+        "北原春希",
+        "北原",
+        "春希君",
+        "老哥",
+        "北原前辈",
+        "北原君"
+      ]
+    },
+    {
+      "name": "雪菜",
+      "dialogue_count": 7872,
+      "aliases": [
+        "小木曾雪菜",
+        "小木曽雪菜",
+        "小木曾",
+        "小木曽",
+        "小雪",
+        "雪菜姐",
+        "雪菜妹子"
+      ]
+    },
+    {
+      "name": "和纱",
+      "dialogue_count": 6957,
+      "aliases": [
+        "冬马和纱",
+        "冬馬かずさ",
+        "冬马",
+        "冬馬",
+        "かずさ"
+      ]
+    },
+    {
+      "name": "小春",
+      "dialogue_count": 2702,
+      "aliases": [
+        "杉浦小春",
+        "杉浦",
+        "小春春"
+      ]
+    },
+    {
+      "name": "千晶",
+      "dialogue_count": 2505,
+      "aliases": [
+        "和泉千晶",
+        "和泉",
+        "濑能千晶",
+        "瀬能千晶",
+        "濑之内晶",
+        "瀬之内晶",
+        "濑能",
+        "瀬能"
+      ]
+    },
+    {
+      "name": "武也",
+      "dialogue_count": 1914,
+      "aliases": [
+        "饭冢武也",
+        "饭塚武也",
+        "饭塚",
+        "飯塚",
+        "饭冢"
+      ]
+    },
+    {
+      "name": "麻理",
+      "dialogue_count": 1824,
+      "aliases": [
+        "风冈麻理",
+        "风冈",
+        "麻理姐",
+        "麻理小姐"
+      ]
+    },
+    {
+      "name": "曜子",
+      "dialogue_count": 1309,
+      "aliases": [
+        "冬马曜子",
+        "冬馬曜子",
+        "曜子女士",
+        "耀子"
+      ]
+    },
+    {
+      "name": "依绪",
+      "dialogue_count": 1265,
+      "aliases": [
+        "水沢依绪",
+        "水泽依绪",
+        "水沢",
+        "水泽"
+      ]
+    },
+    {
+      "name": "朋",
+      "dialogue_count": 720,
+      "aliases": [
+        "柳原朋",
+        "柳原",
+        "女生２柳原"
+      ]
+    },
+    {
+      "name": "孝宏",
+      "dialogue_count": 580,
+      "aliases": [
+        "小木曾孝宏",
+        "小木曽孝宏"
+      ]
+    },
+    {
+      "name": "滨田",
+      "dialogue_count": 419,
+      "aliases": [
+        "浜田",
+        "浜田先生",
+        "浜田主编"
+      ]
+    },
+    {
+      "name": "佐和子",
+      "dialogue_count": 331,
+      "aliases": [
+        "雨宫佐和子",
+        "雨宮佐和子",
+        "佐和子姐"
+      ]
+    },
+    {
+      "name": "铃木",
+      "dialogue_count": 308,
+      "aliases": [
+        "鈴木"
+      ]
+    },
+    {
+      "name": "雪菜母",
+      "dialogue_count": 275,
+      "aliases": [
+        "雪菜的母亲",
+        "雪菜母亲",
+        "雪菜妈妈",
+        "小木曾母",
+        "小木曽母"
+      ]
+    },
+    {
+      "name": "美代子",
+      "dialogue_count": 266,
+      "aliases": [
+        "工藤",
+        "工藤小姐",
+        "工藤美代子"
+      ]
+    },
+    {
+      "name": "松冈",
+      "dialogue_count": 252,
+      "aliases": [
+        "松冈编辑"
+      ]
+    },
+    {
+      "name": "上原",
+      "dialogue_count": 227,
+      "aliases": []
+    },
+    {
+      "name": "佐藤",
+      "dialogue_count": 204,
+      "aliases": []
+    },
+    {
+      "name": "？？？",
+      "dialogue_count": 192,
+      "aliases": []
+    },
+    {
+      "name": "和希",
+      "dialogue_count": 152,
+      "aliases": []
+    },
+    {
+      "name": "美穗子",
+      "dialogue_count": 148,
+      "aliases": [
+        "矢田美穗子",
+        "美穂子",
+        "矢田"
+      ]
+    },
+    {
+      "name": "亚子",
+      "dialogue_count": 129,
+      "aliases": [
+        "杉浦亚子",
+        "亜子"
+      ]
+    },
+    {
+      "name": "亲志",
+      "dialogue_count": 126,
+      "aliases": [
+        "親志",
+        "早坂",
+        "早坂亲志"
+      ]
+    },
+    {
+      "name": "早百合",
+      "dialogue_count": 124,
+      "aliases": []
+    },
+    {
+      "name": "中川",
+      "dialogue_count": 116,
+      "aliases": []
+    },
+    {
+      "name": "雪菜父",
+      "dialogue_count": 106,
+      "aliases": [
+        "雪菜的父亲",
+        "雪菜父亲",
+        "雪菜爸爸",
+        "小木曾父",
+        "小木曽父"
+      ]
+    },
+    {
+      "name": "男学生1",
+      "dialogue_count": 101,
+      "aliases": []
+    },
+    {
+      "name": "雪音",
+      "dialogue_count": 96,
+      "aliases": []
+    },
+    {
+      "name": "木崎",
+      "dialogue_count": 91,
+      "aliases": []
+    },
+    {
+      "name": "吉田",
+      "dialogue_count": 75,
+      "aliases": []
+    },
+    {
+      "name": "诹访老师",
+      "dialogue_count": 74,
+      "aliases": []
+    },
+    {
+      "name": "榛名",
+      "dialogue_count": 66,
+      "aliases": []
+    },
+    {
+      "name": "女学生1",
+      "dialogue_count": 57,
+      "aliases": []
+    },
+    {
+      "name": "男学生2",
+      "dialogue_count": 46,
+      "aliases": []
+    },
+    {
+      "name": "邻座的女生",
+      "dialogue_count": 38,
+      "aliases": []
+    },
+    {
+      "name": "店员",
+      "dialogue_count": 38,
+      "aliases": []
+    },
+    {
+      "name": "高柳",
+      "dialogue_count": 38,
+      "aliases": []
+    },
+    {
+      "name": "田中",
+      "dialogue_count": 37,
+      "aliases": []
+    },
+    {
+      "name": "录音导演",
+      "dialogue_count": 36,
+      "aliases": []
+    },
+    {
+      "name": "女学生2",
+      "dialogue_count": 34,
+      "aliases": []
+    },
+    {
+      "name": "美穗子的母亲",
+      "dialogue_count": 31,
+      "aliases": []
+    },
+    {
+      "name": "迪普雷",
+      "dialogue_count": 30,
+      "aliases": []
+    },
+    {
+      "name": "男学生3",
+      "dialogue_count": 25,
+      "aliases": []
+    },
+    {
+      "name": "领队",
+      "dialogue_count": 24,
+      "aliases": []
+    },
+    {
+      "name": "男性录音室职员",
+      "dialogue_count": 24,
+      "aliases": []
+    },
+    {
+      "name": "主编",
+      "dialogue_count": 23,
+      "aliases": [
+        "編集長"
+      ]
+    },
+    {
+      "name": "客人2",
+      "dialogue_count": 22,
+      "aliases": []
+    },
+    {
+      "name": "女记者",
+      "dialogue_count": 22,
+      "aliases": []
+    },
+    {
+      "name": "客房部主管",
+      "dialogue_count": 22,
+      "aliases": []
+    },
+    {
+      "name": "业者",
+      "dialogue_count": 20,
+      "aliases": [
+        "業者",
+        "搬家业者"
+      ]
+    },
+    {
+      "name": "男性播报员",
+      "dialogue_count": 20,
+      "aliases": []
+    },
+    {
+      "name": "客人1",
+      "dialogue_count": 19,
+      "aliases": []
+    },
+    {
+      "name": "女学生5",
+      "dialogue_count": 18,
+      "aliases": []
+    },
+    {
+      "name": "女招待",
+      "dialogue_count": 18,
+      "aliases": []
+    },
+    {
+      "name": "女性",
+      "dialogue_count": 17,
+      "aliases": []
+    },
+    {
+      "name": "女学生4",
+      "dialogue_count": 17,
+      "aliases": []
+    },
+    {
+      "name": "司机",
+      "dialogue_count": 17,
+      "aliases": []
+    },
+    {
+      "name": "女学生3",
+      "dialogue_count": 16,
+      "aliases": []
+    },
+    {
+      "name": "轻薄男1",
+      "dialogue_count": 16,
+      "aliases": []
+    }
+  ],
+  "locations_by_mention_count": [
+    {
+      "name": "舞台",
+      "mention_count": 216,
+      "primary_scene_count": 2
+    },
+    {
+      "name": "峰城大",
+      "mention_count": 210,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "车站",
+      "mention_count": 193,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "教室",
+      "mention_count": 163,
+      "primary_scene_count": 10
+    },
+    {
+      "name": "电车",
+      "mention_count": 153,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "音乐室",
+      "mention_count": 133,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "编辑部",
+      "mention_count": 127,
+      "primary_scene_count": 4
+    },
+    {
+      "name": "小木曾家",
+      "mention_count": 93,
+      "primary_scene_count": 4
+    },
+    {
+      "name": "峰城大附属",
+      "mention_count": 79,
+      "primary_scene_count": 3
+    },
+    {
+      "name": "第二音乐室",
+      "mention_count": 76,
+      "primary_scene_count": 4
+    },
+    {
+      "name": "机场",
+      "mention_count": 74,
+      "primary_scene_count": 2
+    },
+    {
+      "name": "酒店",
+      "mention_count": 73,
+      "primary_scene_count": 2
+    },
+    {
+      "name": "温泉",
+      "mention_count": 72,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "南末次",
+      "mention_count": 71,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "峰城大学",
+      "mention_count": 69,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "维也纳",
+      "mention_count": 69,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "开樱社",
+      "mention_count": 64,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "医院",
+      "mention_count": 54,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "冬马家",
+      "mention_count": 51,
+      "primary_scene_count": 3
+    },
+    {
+      "name": "旅馆",
+      "mention_count": 40,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "走廊",
+      "mention_count": 40,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "巴黎",
+      "mention_count": 36,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "便利店",
+      "mention_count": 32,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "公园",
+      "mention_count": 29,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "餐厅",
+      "mention_count": 28,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "录音室",
+      "mention_count": 27,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "斯特拉斯堡",
+      "mention_count": 27,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "咖啡店",
+      "mention_count": 25,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "超市",
+      "mention_count": 25,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "成田机场",
+      "mention_count": 19,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "末次町",
+      "mention_count": 19,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "后台",
+      "mention_count": 18,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "第一音乐室",
+      "mention_count": 18,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "体育馆",
+      "mention_count": 16,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "屋顶",
+      "mention_count": 16,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "站台",
+      "mention_count": 15,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "书店",
+      "mention_count": 14,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "病房",
+      "mention_count": 12,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "青泉大学",
+      "mention_count": 12,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "休息室",
+      "mention_count": 11,
+      "primary_scene_count": 0
+    },
+    {
+      "name": "居酒屋",
+      "mention_count": 6,
+      "primary_scene_count": 2
+    },
+    {
+      "name": "活动室",
+      "mention_count": 6,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "车厢",
+      "mention_count": 6,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "和纱的房间",
+      "mention_count": 5,
+      "primary_scene_count": 1
+    },
+    {
+      "name": "河边",
+      "mention_count": 4,
+      "primary_scene_count": 2
+    }
+  ],
+  "key_terms": [
+    "WHITE ALBUM",
+    "届かない恋",
+    "SOUND OF DESTINY",
+    "届かない恋（无法传达的爱恋）",
+    "轻音部",
+    "峰城大学附属高中",
+    "峰城大学",
+    "开樱社",
+    "KnightsRecord",
+    "斯特拉斯堡",
+    "维也纳",
+    "巴黎",
+    "学园祭",
+    "情人节音乐会",
+    "圣诞夜",
+    "白色相簿的季节"
+  ]
+}

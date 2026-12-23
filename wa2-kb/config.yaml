@@ -1,0 +1,48 @@
+project: wa2-kb
+raw_unpacked_dir: "./raw_unpacked"
+cache_dir: "cache"
+
+chunking:
+  target_min_chars: 600
+  target_max_chars: 800
+  soft_min_chars: 500
+  hard_max_chars: 1000
+  target_chunk_count_min: 2500
+  target_chunk_count_max: 3800
+
+annotation:
+  summary_min_chars: 80
+  summary_max_chars: 300
+  short_chunk_threshold: 80
+  short_summary_min_chars: 15
+  short_summary_max_chars: 80
+  key_entities_min: 3
+  key_entities_max: 8
+  max_retries: 3
+  setsuna_knowledge_enum:
+    - FIRSTHAND
+    - HEARD_LATER
+    - UNSEEN
+  emotion_tone_enum:
+    - 幸福
+    - 日常
+    - 温馨
+    - 暧昧
+    - 隐忍
+    - 愧疚
+    - 悲伤
+    - 不安
+    - 崩溃
+    - 决意
+    - 释然
+    - 紧张
+    - 搞笑
+  safety_level_enum:
+    - normal
+    - intimate
+
+style_extraction:
+  reply_min_chars: 2
+  reply_max_chars: 120
+  max_pairs_per_chunk: 2
+  haruki_forbidden_regex: "春希|春希君|春希くん|北原"

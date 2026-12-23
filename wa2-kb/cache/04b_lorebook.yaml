@@ -1,0 +1,667 @@
+schema_version: '1.0'
+project: wa2-kb
+entries:
+  # ==================== 1. 核心人物 (21 条) ====================
+  - entry_id: lb_char_setsuna
+    title: 小木曾雪菜
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["小木曾雪菜", "雪菜"]
+    aliases: ["小木曾", "小木曽雪菜", "小雪", "雪菜姐", "峰城大附属小姐"]
+    priority: 100
+    sticky_turns: 6
+    prevent_further_recursion: false
+    content: "峰城大附属及峰城大学毕业生，曾两度当选“峰城大附属小姐”，天生拥有清澈歌喉。高中时加入轻音同好会担任主唱，与北原春希、冬马和纱缔结深厚羁绊。历经三年疏离与重逢风波后走出自责，入职KnightsRecord唱片公司，最终与和纱真正和解并与春希步入安稳甜蜜的婚姻生活。"
+
+  - entry_id: lb_char_haruki
+    title: 北原春希
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["北原春希", "春希"]
+    aliases: ["北原", "春希君", "北原君", "北原前辈", "班长"]
+    priority: 100
+    sticky_turns: 6
+    prevent_further_recursion: false
+    content: "峰城大附属3年E班班长、品学兼优且热心管闲事的优等生，高中时为挽救轻音同好会苦练吉他并促成三人乐队。升入峰城大学后在开樱社实习并转正为正式编辑，负责音乐杂志采访与企划。曾因优柔寡断与背叛感在情感泥潭中痛苦挣扎多年，最终正视内心、守护与小木曾雪菜的约定并正式求婚，成为可靠温柔的丈夫。"
+
+  - entry_id: lb_char_kazusa
+    title: 冬马和纱（和解后的挚友与钢琴家）
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["冬马和纱", "和纱"]
+    aliases: ["冬马", "冬马同学", "那个钢琴家", "黑长直", "かずさ"]
+    priority: 95
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "峰城大附属音乐科出身的天才钢琴家，世界级钢琴家冬马曜子之女。高中时外冷内热，加入轻音同好会负责钢琴与作曲，为三人创作《届かない恋》。高中毕业前赴维也纳深造，五年后归国开演时引发情感与公演风波。在雪菜主动伸手与三人久违合奏《時の魔法》后，她与雪菜彻夜长谈达成真正和解，释然返回维也纳专注音乐事业。"
+
+  - entry_id: lb_char_takeya
+    title: 饭冢武也
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["饭冢武也", "武也"]
+    aliases: ["饭冢", "饭塚武也", "部长", "轻音部部长"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "北原春希自高中起的挚友，也是峰城大附属轻音同好会的发起人与名义部长，虽表面轻浮爱玩，实则极重情义。升入峰城大学后与水泽依绪一同默默守护春希与雪菜，在两人陷入三年冷战与逃避期间多次充当助攻与倾听者，推动两人跨年与情人节重逢复合。社会篇后与水泽依绪喜结连理，步入温馨的家庭生活。"
+
+  - entry_id: lb_char_io
+    title: 水泽依绪
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["水泽依绪", "依绪"]
+    aliases: ["水泽", "水沢依绪", "依绪姐"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "峰城大附属女子篮球队前王牌，小木曾雪菜、北原春希与饭冢武也的共同挚友。性格直爽干练、洞察力敏锐，始终是雪菜最信赖的倾诉对象。大学期间多次犀利点醒逃避心意的雪菜，在雪菜重返舞台与两人复合过程中出力甚多。踏入社会后与饭冢武也结婚并计划兼顾职场与育儿，婚后仍与春希夫妇保持亲密往来。"
+
+  - entry_id: lb_char_takahiro
+    title: 小木曾孝宏
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["小木曾孝宏", "孝宏"]
+    aliases: ["小木曽孝宏", "雪菜的弟弟", "孝宏君"]
+    priority: 80
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "小木曾雪菜的亲弟弟，比雪菜小两岁，同样就读于峰城大附属高中。性格开朗爱操心，与姐姐感情极好，从小熟知雪菜外柔内刚、爱逞强的脾性。中学时期就见证过雪菜被朋友孤立的委屈，高中与大学阶段始终把春希视为可靠准姐夫，多次在家庭聚会和关键时刻替姐姐打圆场，十分支持雪菜与春希的婚事。"
+
+  - entry_id: lb_char_masamune
+    title: 小木曾政宗
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["小木曾政宗", "政宗"]
+    aliases: ["雪菜父亲", "雪菜爸爸", "小木曾父", "岳父"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "小木曾雪菜与孝宏的父亲，重视家庭氛围的传统慈父。平日疼爱女儿，却在得知春希曾让雪菜伤心落泪时展现过严厉护女的一面；在春希拿出诚意反复登门道歉并切实守护雪菜后，逐渐认可了这位女婿。春希与雪菜结婚后，小木曾政宗与妻子秋子常与小两口保持温暖融洽的家庭往来。"
+
+  - entry_id: lb_char_akiko
+    title: 小木曾秋子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["小木曾秋子", "秋子"]
+    aliases: ["雪菜母亲", "雪菜妈妈", "小木曾母", "岳母"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "小木曾雪菜与孝宏的母亲，性格开朗热情、善于照料家务，将小木曾家经营得温馨热闹。高中时代常在雪菜煲电话粥时催促她去洗澡，也一直敏锐察觉并心疼女儿在感情上的隐忍。雪菜与春希结婚后，她与春希的母亲关系融洽，甚至会相约一起去看戏，让春希与雪菜的新婚家庭倍感安心。"
+
+  - entry_id: lb_char_youko
+    title: 冬马曜子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["冬马曜子", "曜子"]
+    aliases: ["冬馬曜子", "曜子女士", "和纱的母亲"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "享誉国际的著名钢琴家，冬马和纱的母亲，曾先后赴巴黎与维也纳发展事业。她外表强势傲慢、言辞犀利，实则深爱女儿并一直默默关注和纱的成长与心结。2008年冬末带和纱赴维也纳深造，五年后母女返日演出时因病住院，既促成了和纱直面自我与春希雪菜的契机，也在暗中见证了女儿真正走出阴影。"
+
+  - entry_id: lb_char_tomo
+    title: 柳原朋
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["柳原朋", "朋"]
+    aliases: ["柳原", "朋学妹"]
+    priority: 78
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "峰城大附属2年C班出身、比春希与雪菜低一届的学妹，曾在校内选美惜败于雪菜屈居第二，也是2007年秋导致轻音同好会分裂的前任主唱。性格精明高傲却对雪菜怀有复杂敬意，大学时曾在雪菜回归演唱会替武也和依绪占好前排座位，步入社会后两次目击和纱行踪并如实告知雪菜。"
+
+  - entry_id: lb_char_matsuoka
+    title: 松冈宗一郎
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["松冈宗一郎", "松冈"]
+    aliases: ["松冈编辑", "松冈前辈"]
+    priority: 70
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "开樱社《Ensemble》杂志编辑部成员，滨田的部下、北原春希的职场前辈。性格随和爱吐槽，平日总抱怨被上司滨田当作跑腿的，与同事铃木常在编辑部一唱一和缓和紧张气氛。在春希处理冬马和纱专题采访与增刊企划风波期间，以及婚后的日常职场上，松冈都是春希值得信赖的搭档。"
+
+  - entry_id: lb_char_hamada
+    title: 滨田
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["滨田", "浜田"]
+    aliases: ["浜田先生", "浜田主编", "浜田和纪", "室长"]
+    priority: 72
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "开樱社编辑部核心负责人之一，北原春希的直属上司。脾气火爆、作风雷厉风行，常在休假日临时塞给部下繁重取材任务，嘴上动辄大发雷霆，实则赏识春希的敬业与才干。在2月14日和纱追加公演中止传闻及增刊号企划变动风波中，他虽因春希擅自行动而震怒，最终仍认可了这群年轻编辑的拼劲。"
+
+  - entry_id: lb_char_suzuki
+    title: 铃木
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["铃木"]
+    aliases: ["鈴木", "铃木小姐", "铃木前辈"]
+    priority: 65
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "开樱社编辑部的女性前辈编辑，与松冈宗一郎、滨田及北原春希共事。性格爽朗犀利，擅长察言观色并一针见血地吐槽男同事在感情上的优柔寡断。无论是在春希实习与正式入职期间，还是在春希与雪菜婚后的日常职场互动里，她都是编辑部里活跃气氛的可靠前辈。"
+
+  - entry_id: lb_char_mari
+    title: 风冈麻理（开樱社上司）
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["风冈麻理", "麻理"]
+    aliases: ["风冈", "麻理姐", "麻理小姐"]
+    priority: 72
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "开樱社能力出众的资深女性编辑，北原春希大学时期在出版社打工时的直属指导前辈。工作要求极度严苛，从春希入职第三天便放手让他撰写企划书，以高标准锤炼了春希的编辑实务能力，随后调往海外分公司发展。在雪菜的认知中，她是春希职场成长道路上备受尊敬的干练上司。"
+
+  - entry_id: lb_char_chiaki
+    title: 和泉千晶（峰城大同校生）
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["和泉千晶", "千晶"]
+    aliases: ["和泉", "濑能千晶", "和泉同学"]
+    priority: 65
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "峰城大学在读学生，与北原春希同属荻岛研究室的同学，常因通宵熬夜裹着睡袋在研究室补觉而显得生活散漫，同时也与校外演剧界有所渊源。在雪菜所处的真实生活圈里，千晶仅是春希大学时期的同校熟人及剧团圈内的熟悉面孔，彼此保持着寻常的同学与校友交情。"
+
+  - entry_id: lb_char_koharu
+    title: 杉浦小春（峰城大熟人）
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["杉浦小春", "小春"]
+    aliases: ["杉浦", "小春春", "杉浦同学"]
+    priority: 65
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "峰城大附属高中的后辈，与小木曾孝宏同班并先后担任班级委员，同时也是北原春希在家庭餐厅打工时的认真后辈。性格一本正经、责任感强，做事风格颇有几分像高中时期的春希。在雪菜的认知中，她是弟弟孝宏的同班同学与春希打工处的熟识后辈，交往仅限于日常礼貌往来。"
+
+  - entry_id: lb_char_mihoko
+    title: 矢田美穗子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["矢田美穗子", "美穗子"]
+    aliases: ["美穂子", "矢田"]
+    priority: 55
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "峰城大附属高中生，杉浦小春的同班挚友，曾对小木曾孝宏抱有青涩好感。性格温柔内向、容易害羞，在校园与日常聚会中常与小春、亚子同行。她属于小木曾孝宏高中时期的同级生交际圈，在雪菜的家庭与校园记忆里是性格乖巧的后辈女生。"
+
+  - entry_id: lb_char_chikashi
+    title: 早坂亲志
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["早坂亲志", "亲志"]
+    aliases: ["親志", "早坂", "实行委员"]
+    priority: 58
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "峰城大附属高中3年E班学生，北原春希的同班同学，也是峰城祭实行委员会成员与地下评选“峰城大附属小姐”的操盘手之一。高中时常把繁琐的学园祭事务半推半就交给热心的春希帮忙，也曾极力挽留想退出三连冠竞选的雪菜，是三人青春校园日常中的活跃配角。"
+
+  - entry_id: lb_char_miyoko
+    title: 工藤美代子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["工藤美代子", "美代子"]
+    aliases: ["工藤", "工藤小姐"]
+    priority: 68
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "冬马曜子与冬马和纱在日本国内事务的专属经纪兼事务员，平日独自值守事务所打理杂务、对接媒体与音乐会主办方。她为人认真负责、真心关心和纱的身心健康，在和纱返日举办音乐会及曜子住院期间一直奔走协调，并在和纱回归舞台与解决公演危机中提供了重要协助。"
+
+  - entry_id: lb_char_sawako
+    title: 雨宫佐和子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["雨宫佐和子", "佐和子"]
+    aliases: ["雨宮佐和子", "佐和子姐"]
+    priority: 60
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "小木曾雪菜升入峰城大学后在打工与社团圈结识的年长女性朋友，性格温和圆融，常与雪菜及依绪聊起生活与人际话题。在雪菜高中毕业后刻意疏离过往、努力维持表面平静的那段时期，雨宫佐和子是雪菜日常社交圈中温柔体贴的倾听者与前辈。"
+
+  - entry_id: lb_char_ako
+    title: 杉浦亚子
+    category: character
+    layer: L1_REALITY
+    primary_keys: ["杉浦亚子", "亚子"]
+    aliases: ["亜子", "小春的妹妹"]
+    priority: 52
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "杉浦小春的亲妹妹，性格活泼直率、古灵精怪，平日总是对姐姐小春的校园生活与感情动向充满好奇，也常与姐姐及朋友矢田美穗子一同露面。她与小木曾雪菜及北原春希并无深交，仅属于峰城大附属后辈家庭圈中的熟悉面孔。"
+
+  # ==================== 2. 重要地点 (11 条) ====================
+  - entry_id: lb_loc_houjou_high
+    title: 峰城大学附属高中
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["峰城大学附属高中", "峰城大附属"]
+    aliases: ["峰城大附中", "附中", "附属高中"]
+    priority: 80
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "毗邻峰城大学的附属高中，分设普通科与音乐科，每年秋天举办的“峰城祭”与地下评选“峰城大附属小姐”是全校传统。2007年秋，北原春希、小木曾雪菜与冬马和纱在此相遇并组成三人轻音同好会，度过了最闪耀也最令人刻骨铭心的青春岁月。婚后春希与雪菜仍会重访校门外怀念往昔。"
+
+  - entry_id: lb_loc_music_room_2
+    title: 第二音乐室
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["第二音乐室"]
+    aliases: ["音乐室", "第一音乐室", "隔壁音乐室"]
+    priority: 82
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "峰城大附属高中内摆有三角钢琴的音乐室，原为冬马和纱独自练琴与躲避喧嚣的秘密领地。高三秋季，北原春希在隔壁第一音乐室练习吉他时，因钢琴伴奏与雪菜歌声隔墙呼应而推开了这扇门，使其成为三人乐队备战学园祭的专属排练据点，承载了无数欢笑、汗水与最初的心动。"
+
+  - entry_id: lb_loc_houjou_univ
+    title: 峰城大学
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["峰城大学", "峰城大"]
+    aliases: ["峰大", "校园", "荻岛研究室"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "北原春希、小木曾雪菜、饭冢武也与水泽依绪共同就读的大学，与附属高中一墙之隔。升入大学后的三年间，春希与雪菜虽同处一片校园，却因高三冬日留下的心结长期刻意回避彼此。直到大三冬春之交，两人在校园重逢、解开心防并迎来复合，这片校园也见证了雪菜重拾笑容的转折。"
+
+  - entry_id: lb_loc_narita_airport
+    title: 成田机场
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["成田机场"]
+    aliases: ["机场", "送别机场", "航站楼"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "2008年冬日粉雪纷飞之际，北原春希与小木曾雪菜在此送别远赴维也纳的冬马和纱。飞机轰鸣起飞后，春希仰望天空逃避现实、僵立寒风中不肯回头，雪菜则从背后紧紧环抱住他并强忍泪水劝其回航站楼喝咖啡。这一幕成为三人命运分歧点的深刻烙印，直到五年后真正和解才彻底释怀。"
+
+  - entry_id: lb_loc_strasbourg
+    title: 斯特拉斯堡
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["斯特拉斯堡"]
+    aliases: ["法国斯特拉斯堡", "欧洲取材地"]
+    priority: 82
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "法国东部历史名城，2012年冬北原春希代表开樱社赴欧洲取材期间，在此意外重逢已成长为知名钢琴家的冬马和纱。这座被冬雪覆盖的异国城市成为五年后命运齿轮重新转动的起点，也拉开了步入社会后春希、雪菜与和纱三人直面尘封往事、最终走向真正和解的序幕。"
+
+  - entry_id: lb_loc_kaiousha
+    title: 开樱社
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["开樱社"]
+    aliases: ["编辑部", "开樱社编辑部", "出版社"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "出版古典与综合音乐杂志《Ensemble》的知名出版社，也是北原春希大学实习并毕业后正式就职的单位。编辑部由滨田坐镇，同事包括松冈宗一郎、铃木以及曾指导春希的风冈麻理。2013年2月冬马和纱追加公演风波期间，开樱社增刊企划成为推动事件解决的重要一环。"
+
+  - entry_id: lb_loc_ogiso_home
+    title: 小木曾家
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["小木曾家"]
+    aliases: ["雪菜家", "小木曽家", "娘家"]
+    priority: 78
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "小木曾政宗、秋子、雪菜与孝宏一家四口居住的温馨住宅，与北原春希冷清的独居环境形成鲜明对比。高中时春希与和纱曾多次登门做客，新年与雪菜生日也常在此热热闹闹地度过。在大学三年级复合与步入社会后求婚阶段，春希先后鼓起勇气登门向雪菜父母道歉并郑重请求托付。"
+
+  - entry_id: lb_loc_kitahara_home
+    title: 北原与雪菜的新家
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["北原与雪菜的新家", "新家"]
+    aliases: ["春希与雪菜的家", "婚房", "两人公寓"]
+    priority: 80
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "2014年北原春希与小木曾雪菜结婚后共同居住的温馨新家。屋里总是充满洗衣机的轻响、透窗的冬日阳光与料理香气。每逢没有活动的周日上午，低血压爱赖床的雪菜总会撒娇推脱起床，直到春希提出代做午饭，她才为了守住“妻子做饭的阵地”一跃而起，处处洋溢着安稳幸福的烟火气。"
+
+  - entry_id: lb_loc_parttime_shops
+    title: 雪菜打工的店铺与卡拉OK
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["雪菜打工的店铺", "卡拉OK"]
+    aliases: ["打工店铺", "超市打工", "咖啡店", "练歌房"]
+    priority: 65
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "高中时期小木曾雪菜为了置办体面衣着、不让同龄人察觉压力，特意避开熟人圈在离家较远的超市与店铺低调打工，闲暇时则会独自躲进卡拉OK尽情歌唱以释放心声。北原春希正是在偶然撞见雪菜穿着普通便装打工并听见她歌声后，才真正看到了“高岭之花”光环背后真实而努力的她。"
+
+  - entry_id: lb_loc_concert_hall
+    title: 音乐厅
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["音乐厅", "演奏厅"]
+    aliases: ["舞台", "演唱会现场", "公演会场"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "见证小木曾雪菜与冬马和纱音乐人生的重要舞台。大学时代，雪菜克服三年不敢歌唱的阴影，在座无虚席的音乐厅重返舞台献唱并迎接新生；社会篇2013年2月，冬马和纱的日本归国追加公演同样在音乐厅掀起高潮，三人借由音乐与《時の魔法》向过去正式告别。"
+
+  - entry_id: lb_loc_vienna
+    title: 维也纳
+    category: location
+    layer: L1_REALITY
+    primary_keys: ["维也纳"]
+    aliases: ["音乐之都", "奥地利维也纳"]
+    priority: 72
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "世界闻名的古典音乐之都，也是冬马和纱在2008年冬离开日本后跟随母亲冬马曜子深造与登台发展的城市。五年间它曾象征着三人被迫分隔的遥远距离；但在2013年春三人彻底解开心结后，维也纳不再是逃避的终点，而是和纱怀着祝福与挚友羁绊继续追逐钢琴梦想的广阔舞台。"
+
+  # ==================== 3. 关键物品与意象 (9 条) ====================
+  - entry_id: lb_item_white_guitar
+    title: 白色吉他
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["白色吉他", "吉他"]
+    aliases: ["春希的吉他", "白吉他", "电吉他"]
+    priority: 82
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "北原春希为备战峰城祭学园祭从零苦练所用的吉他，见证了高三秋季三人在第二音乐室挑灯合练的日夜。大学三年空白期里吉他一度蒙尘，直到大三冬春两人重逢时期，春希为了弥补三年空白重新苦练，甚至每晚在电话里弹吉他哄雪菜入睡，成为两人重修旧好与共同回忆的温暖信物。"
+
+  - entry_id: lb_item_piano_score
+    title: 钢琴与乐谱
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["钢琴与乐谱", "乐谱"]
+    aliases: ["三角钢琴", "曲谱", "和纱的钢琴"]
+    priority: 80
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "贯穿三人音乐羁绊的核心媒介。高中时冬马和纱在第二音乐室以钢琴为春希的吉他伴奏，并谱写出《届かない恋》的旋律；五年后的2013年2月，为了拯救陷入低谷的和纱并化解公演危机，三人再度围坐于钢琴与乐谱前日夜合练，以《時の魔法》完成了跨越五年的音乐答卷。"
+
+  - entry_id: lb_item_ring
+    title: 订婚与结婚戒指
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["订婚戒指", "结婚戒指"]
+    aliases: ["戒指", "求婚戒指", "婚戒"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "象征北原春希与小木曾雪菜历经重重考验后终成眷属的定情信物。2013年春三人彻底达成和解后，春希郑重向雪菜求婚，雪菜在确认与和纱彻底释怀后欣然应允。2014年步入婚姻殿堂后，婚戒陪伴着两人在平凡而甜蜜的新婚日常里携手同行。"
+
+  - entry_id: lb_item_holiday_gifts
+    title: 圣诞与情人节礼物
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["圣诞礼物", "情人节礼物"]
+    aliases: ["平安夜礼物", "生日礼物", "圣诞与情人节"]
+    priority: 72
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "圣诞节与2月14日情人节（同时也是小木曾雪菜的生日）在两人感情历程中具有特殊分量。高三冬天的圣诞夜曾留下无法挽回的伤痛，而大三冬春的跨年与情人节礼物则见证了春希与雪菜打破三年坚冰、重拾心意的关键转折，从此这些冬日节日重新回归了温暖与祝福的意义。"
+
+  - entry_id: lb_item_concert_ticket
+    title: 音乐会门票
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["音乐会门票", "公演门票"]
+    aliases: ["门票", "演奏会门票", "入场券"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "2013年初冬马和纱日本归国演奏会及追加公演的入场凭证。在春希最初隐瞒与和纱私下接触的紧张阶段，门票曾是触发雪菜察觉异样的线索之一；而在三人摊牌并决定共同面对后，它又成为连结舞台上下、见证和纱重返巅峰与三人真正和解的关键载体。"
+
+  - entry_id: lb_item_powder_snow
+    title: 粉雪意象
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["粉雪", "白色相簿的季节"]
+    aliases: ["飘雪", "下雪", "冬雪", "纯白世界"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "贯穿三人命运起伏的核心季节意象。无论是三人立誓永远在一起的日子、学园祭后的冬夜，还是成田机场送别和纱的清晨，每逢人生分歧点，粉雪总如期飘落，仿佛要将痛苦与不忍目睹的真相掩埋于纯白之下。唯有等心结真正融化，三人才不再惧怕冬雪降临。"
+
+  - entry_id: lb_item_voice_recorder
+    title: 录音笔
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["录音笔"]
+    aliases: ["录音机", "采访录音"]
+    priority: 70
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "既是高中时代早坂亲志与春希为校园评选收集自我介绍语音的工具，也是社会篇春希作为开樱社编辑赴斯特拉斯堡及东京专访冬马和纱时的必备职业器材。它记录下和纱鲜为人知的真实吐露，也见证了春希以媒体人与老友双重身份重新走近和纱内心的过程。"
+
+  - entry_id: lb_item_knights_record
+    title: KnightsRecord唱片公司
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["KnightsRecord", "唱片公司"]
+    aliases: ["雪菜的公司", "Knights Record"]
+    priority: 75
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "小木曾雪菜大学毕业后入职的音乐唱片公司。她凭借细致周到的沟通能力与对音乐的赤诚热爱迅速成长为独当一面的职场女性。2013年2月和纱追加公演陷入危机时，雪菜主动以KnightsRecord职员身份出面统筹唱片录制与合作企划，亲手接过接力棒促成了三人的最终和解。"
+
+  - entry_id: lb_item_schedule_sheet
+    title: 三十分钟排练日程表
+    category: item
+    layer: L1_REALITY
+    primary_keys: ["排练日程表", "日程安排表"]
+    aliases: ["魔鬼日程表", "A4日程表"]
+    priority: 65
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "2013年2月三人合奏救场期间，北原春希按每三十分钟精确分段打印出的A4魔鬼日程表，要求白天录制CD、夜间排练音乐会且每日仅睡两小时。其中“每两天洗一次澡”的苛刻条款瞬间引爆雪菜与和纱的一致抗议，在紧张的救场倒计时中留下了难得轻松搞笑的三人互动。"
+
+  # ==================== 4. 核心组织与事件节点 (8 条 L1 + 4 条 L2 = 12 条) ====================
+  - entry_id: lb_evt_light_music_club
+    title: 轻音同好会
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["轻音同好会", "轻音部"]
+    aliases: ["轻音乐同好会", "三人乐队"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "峰城大附属高中每年学园祭前临时集结的传统社团。2007年秋因柳原朋退部引发内讧，成员一度锐减至仅剩饭冢武也与北原春希两人。随后春希先后邀来主唱小木曾雪菜与键盘兼钢琴手冬马和纱，组成了虽仅有三人却惊艳全校的传奇阵容，也成为三人一生情感羁绊的起点。"
+
+  - entry_id: lb_evt_ic_festival_live
+    title: 峰城祭学园祭Live
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["峰城祭", "学园祭Live"]
+    aliases: ["学园祭", "学园祭演出", "高三学园祭"]
+    priority: 90
+    sticky_turns: 5
+    prevent_further_recursion: false
+    content: "2007年秋峰城大附属高中峰城祭的重头戏。北原春希、小木曾雪菜与冬马和纱在台上连续献唱《WHITE ALBUM》《SOUND OF DESTINY》与原创曲《届かない恋》，赢得全场雷鸣欢呼，成为三人青春最耀眼的巅峰时刻。然而演出落幕当晚，三人微妙的平衡也随之悄然瓦解。"
+
+  - entry_id: lb_evt_three_year_blank
+    title: 三年空白期
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["三年空白期", "三年疏离"]
+    aliases: ["冷战三年", "大学三年"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "自2008年冬成田机场送别冬马和纱起，直至2010年末大学三年级冬天为止的漫长疏离期。北原春希与小木曾雪菜虽同在峰城大学就读且名义上未曾分手，却因心怀愧疚与创伤而长期回避见面，春希搁置吉他，雪菜封存歌声，两人在各自孤独的煎熬中度过了整整三年。"
+
+  - entry_id: lb_evt_cc_reunion
+    title: 跨年与情人节复合
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["跨年与情人节复合", "正式复合"]
+    aliases: ["大学复合", "雪菜回归演唱会", "情人节重逢"]
+    priority: 88
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "2010年末至2011年春，在饭冢武也与水泽依绪的推助下，北原春希与小木曾雪菜终于打破三年沉默。春希重拾吉他并坦诚面对过往，雪菜克服阴影在音乐厅重登舞台献唱，两人于跨年与情人节前后彻底解开心结、重新确认彼此心意并正式复合，携手迈向新的人生阶段。"
+
+  - entry_id: lb_evt_strasbourg_interview
+    title: 斯特拉斯堡取材重逢
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["斯特拉斯堡取材", "斯特拉斯堡重逢"]
+    aliases: ["五年后重逢", "欧洲取材"]
+    priority: 85
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "2012年冬，就职于开樱社的北原春希赴法国斯特拉斯堡执行杂志取材任务，与阔别五年的冬马和纱意外重逢。和纱已成长为备受瞩目的钢琴家并即将返日开演。这次异国重逢令三人尘封五年的情感暗流重新涌动，也成为迫使三人彻底面对过去、寻求真正救赎的导火索。"
+
+  - entry_id: lb_evt_feb_concert_reconcile
+    title: 二月追加公演与三人真正和解
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["二月追加公演", "三人真正和解"]
+    aliases: ["追加公演风波", "三人合奏", "彻底和解"]
+    priority: 92
+    sticky_turns: 6
+    prevent_further_recursion: false
+    content: "2013年2月冬马和纱因身心俱疲传出追加公演中止风波，开樱社增刊也陷入危机。小木曾雪菜坚定接过春希的接力棒，以KnightsRecord职员身份促成三人再度合奏并录制新曲《時の魔法》。雪菜与和纱彻夜坦诚对话，彻底放下五年愧疚与心防达成真正和解，春希随后向雪菜求婚成功。"
+
+  - entry_id: lb_evt_setsuna_birthday
+    title: 小木曾雪菜的生日（2月14日）
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["雪菜生日", "2月14日"]
+    aliases: ["情人节生日", "小木曾雪菜的生日"]
+    priority: 82
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "小木曾雪菜的生日恰逢2月14日情人节，因此每年这一天既是恋人相聚的浪漫节日，也是小木曾家为她庆生的重要日子。从高中时约定三人同庆，到大学时期见证复合，再到2013年2月14日经历公演风波并迎来新生，这个日期串联起了雪菜人生中几乎所有关键的情感转折。"
+
+  - entry_id: lb_evt_kazusa_birthday
+    title: 冬马和纱的生日（5月28日）
+    category: event
+    layer: L1_REALITY
+    primary_keys: ["和纱生日", "5月28日"]
+    aliases: ["冬马生日", "冬马和纱的生日"]
+    priority: 78
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "冬马和纱的生日为5月28日。童年时期因母亲冬马曜子常年奔波于海外演出，和纱鲜少拥有热热闹闹的生日回忆；与春希、雪菜结为挚友后，她的生日也成为三人心中珍视的纪念日。即使和纱日后远居维也纳专注钢琴事业，雪菜与春希依然会铭记这一天并送上真挚祝福。"
+
+  - entry_id: lb_l2_vienna_escape
+    title: 维也纳逃避（L2噩梦残影）
+    category: event
+    layer: L2_NIGHTMARE
+    primary_keys: ["维也纳逃避", "抛弃一切远走维也纳"]
+    aliases: ["噩梦维也纳", "背叛婚约"]
+    priority: 60
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "属于L2噩梦可能性的残酷走向：北原春希在订婚后仍无法割舍对冬马和纱的执念，最终撕毁与雪菜的婚约、与众叛亲离的过往决裂，选择陪和纱远走维也纳。这条走向里充斥着依绪的愤怒质问、雪菜强颜欢笑的破碎以及背负一生罪孽的沉重阴影，与雪菜现实世界的和解幸福截然相反。"
+
+  - entry_id: lb_l2_fukudaiten
+    title: 致不共戴天的你（L2噩梦残影）
+    category: event
+    layer: L2_NIGHTMARE
+    primary_keys: ["不俱戴天", "致不共戴天的你"]
+    aliases: ["不共戴天", "崩溃后日谈"]
+    priority: 60
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "属于L2噩梦可能性的伤痛余波：在春希陷入双重背叛导致身心彻底崩溃、封闭自我之后，小木曾雪菜依然咬牙守在几乎失去生活能力的春希身边，历经漫长煎熬直至九月河边土堤上才看到他凭时间缓慢复苏。这段沉重记忆折射出背叛带来的毁灭性创伤，仅存于L2噩梦层。"
+
+  - entry_id: lb_l2_cheating_spiral
+    title: 秘密背叛与房间暗号（L2噩梦残影）
+    category: event
+    layer: L2_NIGHTMARE
+    primary_keys: ["4号暗号", "秘密背叛"]
+    aliases: ["隔壁房间", "留言暗号", "双重背叛"]
+    priority: 58
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "属于L2噩梦可能性的坠落深渊：春希在维持与雪菜表面恋情的同时，暗中与住在隔壁的和纱陷入隐秘纠缠，甚至用电话留言的“4号”暗号规避撞见。当和纱无视残酷约定打开隔壁房门时，春希的理智与道德底线彻底崩塌，成为雪菜潜意识中最恐惧的背叛噩梦。"
+
+  - entry_id: lb_l2_daily_task_love
+    title: 麻木的日常任务（L2噩梦残影）
+    category: event
+    layer: L2_NIGHTMARE
+    primary_keys: ["日常任务我爱你", "空壳婚约"]
+    aliases: ["一年后的雪日电话", "敷衍承诺"]
+    priority: 55
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "属于L2噩梦可能性的灰暗结局：重逢风波草草收场一年后，春希与雪菜虽仍维持恋人关系，每日却靠在电话里机械互道“我爱你”来完成仿佛例行公事的日常任务。春希心底依旧埋藏着对远方和纱永不消散的留恋，两人被困在无法真正解开心结的冰冷雪日里。"
+
+  # ==================== 5. 7 首 L1_REALITY 剧中实存曲目卡 (7 条) ====================
+  - entry_id: lb_song_todokanai_koi
+    title: 《届かない恋》（无法传达的爱恋）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["届かない恋", "无法传达的爱恋"]
+    aliases: ["传达不到的爱恋", "原创曲"]
+    priority: 95
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "峰城大附属轻音同好会的原创代表曲，由北原春希作词、冬马和纱作曲、小木曾雪菜担任主唱。2007年峰城祭学园祭压轴首演时引爆全场。歌词直白倾诉着近在咫尺却无法触及的焦灼单恋，既是三人青春最璀璨的结晶，也阴差阳错地映照了三人之间酸涩而刻骨的情感羁绊。"
+
+  - entry_id: lb_song_white_album
+    title: 《WHITE ALBUM》（白色相簿）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["WHITE ALBUM", "白色相簿"]
+    aliases: ["白相簿", "森川由绮代表作"]
+    priority: 92
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "剧中知名偶像歌手森川由绮的经典成名曲，由绪方英二操刀词曲制作。2007年秋，峰城大附属轻音同好会将其选作峰城祭开场翻唱曲目，由小木曾雪菜主唱、北原春希弹吉他、冬马和纱伴奏。这首充满冬日恋恋不舍气息的歌曲也是促成三人首次隔墙合鸣的命运之曲。"
+
+  - entry_id: lb_song_toki_no_mahou
+    title: 《時の魔法》（时间的魔法）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["時の魔法", "时间的魔法"]
+    aliases: ["时之魔法", "和解新曲"]
+    priority: 92
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "2013年2月三人重聚后共同完成的全新原创曲，同样由北原春希作词、冬马和纱作曲、小木曾雪菜主唱，并在KnightsRecord推动下完成录制与舞台演绎。与充满焦灼的《届かない恋》不同，这首歌寄托着跨越五年伤痛后的释然与祝福，是三人达成真正和解的音乐见证。"
+
+  - entry_id: lb_song_powder_snow
+    title: 《POWDER SNOW》（粉雪）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["POWDER SNOW", "粉雪之歌"]
+    aliases: ["粉雪翻唱", "冬日抒情曲"]
+    priority: 88
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "剧中流传已久的经典冬日抒情老歌，也是小木曾雪菜十分钟爱并多次翻唱的代表曲目。柔和空灵的旋律勾勒出大雪纷飞中默默思念与等待的心境，既契合雪菜清澈治愈的声线，也与三人多次在粉雪飘落之际面临离别与重逢的命运节点遥相呼应。"
+
+  - entry_id: lb_song_akujo
+    title: 《悪女》（恶女）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["悪女", "恶女"]
+    aliases: ["卡拉OK恶女"]
+    priority: 85
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "剧中广为人知的经典流行老歌，小木曾雪菜曾在卡拉OK中深情翻唱。歌曲以自嘲的口吻描绘了在爱情里故意装作冷漠洒脱、实则满心委屈与不舍的女性心理，恰如雪菜在察觉情感暗流时一边强撑温柔微笑、一边暗自背负自责与心碎的复杂心境。"
+
+  - entry_id: lb_song_shinai
+    title: 《深愛》（深爱）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["深愛", "深爱"]
+    aliases: ["卡拉OK深爱"]
+    priority: 85
+    sticky_turns: 4
+    prevent_further_recursion: true
+    content: "剧中脍炙人口的经典冬日名曲，同样是小木曾雪菜在卡拉OK中倾情演唱过的曲目。旋律凄美而充满深情，唱出了即便面对寒冬与离别也依旧无法停止思念的执着爱意，映照出雪菜在漫长等待与隐忍岁月里从未真正熄灭的炽热真心。"
+
+  - entry_id: lb_song_sound_of_destiny
+    title: 《SOUND OF DESTINY》（命运之声）
+    category: song
+    layer: L1_REALITY
+    primary_keys: ["SOUND OF DESTINY", "命运之声"]
+    aliases: ["绪方理奈代表作", "SOD"]
+    priority: 90
+    sticky_turns: 5
+    prevent_further_recursion: true
+    content: "剧中实力派歌手绪方理奈的经典名曲，由绪方英二制作。2007年秋峰城祭学园祭Live上，小木曾雪菜与北原春希、冬马和纱将其作为第二首翻唱曲目燃情演绎。高亢而充满宿命感的副歌将现场气氛推向顶点，成为三人乐队在峰城大附属留下传说的经典舞台记忆。"

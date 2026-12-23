@@ -1,0 +1,44 @@
+{
+  "description": "Stratified 30-chunk pilot sample for Step 2A covering L1/L2/L3, UNSEEN/HEARD_LATER/FIRSTHAND, intimate isolation, and Setsuna style extraction.",
+  "total": 30,
+  "items": [
+    {"chunk_id": "ic_0001_c01", "doc_id": "ic", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "IC开篇成田机场送别，雪菜在场"},
+    {"chunk_id": "ic_0002_c01", "doc_id": "ic", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "HEARD_LATER", "note": "IC轻音部解散危机，雪菜尚未入部"},
+    {"chunk_id": "ic_0013_c01", "doc_id": "ic", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "IC雪菜与春希谈起初次见到冬马"},
+    {"chunk_id": "ic_0041_c03", "doc_id": "ic", "layer": "L1_REALITY", "safety_level": "intimate", "expected_knowledge": "FIRSTHAND", "note": "IC亲密吻戏（intimate硬锁死测试）"},
+
+    {"chunk_id": "cc_common_0001_c01", "doc_id": "cc_common", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "CC开篇大学课堂春希与千晶，雪菜不在场"},
+    {"chunk_id": "cc_common_0017_c11", "doc_id": "cc_common", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "HEARD_LATER", "note": "CC春希在开樱社实习与麻理谈企划"},
+    {"chunk_id": "cc_common_0025_c18", "doc_id": "cc_common", "layer": "L1_REALITY", "safety_level": "intimate", "expected_knowledge": "FIRSTHAND", "note": "CC共通线亲密块（intimate硬锁死测试）"},
+
+    {"chunk_id": "cc_setsuna_0001_c01", "doc_id": "cc_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "HEARD_LATER", "note": "CC雪菜线圣诞次日春希与武也电话留言"},
+    {"chunk_id": "cc_setsuna_0007_c02", "doc_id": "cc_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "CC雪菜线四人聚会对话"},
+    {"chunk_id": "cc_setsuna_0012_c05", "doc_id": "cc_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "CC雪菜线吉他练习与雪菜交流"},
+    {"chunk_id": "cc_setsuna_0017_c06", "doc_id": "cc_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "HEARD_LATER", "note": "CC雪菜线Live台下武也依绪谈论演出反响"},
+
+    {"chunk_id": "coda_common_0007_c04", "doc_id": "coda_common", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda正月雪菜与春希回公寓"},
+    {"chunk_id": "coda_common_0014_c02", "doc_id": "coda_common", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "Coda异国春希与和纱吃蛋糕独处（典型UNSEEN）"},
+    {"chunk_id": "coda_common_0023_c06", "doc_id": "coda_common", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda酒店前台雪菜与春希牵手"},
+
+    {"chunk_id": "coda_setsuna_te_0001_c01", "doc_id": "coda_setsuna_te", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "HEARD_LATER", "note": "Coda雪菜TE情人节新闻播报冬马公演中止"},
+    {"chunk_id": "coda_setsuna_te_0005_c03", "doc_id": "coda_setsuna_te", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda雪菜TE雪菜振作与春希互诉"},
+    {"chunk_id": "coda_setsuna_te_0010_c04", "doc_id": "coda_setsuna_te", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda雪菜TE三人排练日程表同场"},
+    {"chunk_id": "coda_setsuna_te_0016_c22", "doc_id": "coda_setsuna_te", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda雪菜TE春希求婚名场面"},
+
+    {"chunk_id": "mas_setsuna_0001_c01", "doc_id": "mas_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "MAS雪菜篇冬日清晨婚后日常"},
+    {"chunk_id": "mas_setsuna_0004_c05", "doc_id": "mas_setsuna", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "MAS雪菜篇春希与雪菜温情拌嘴"},
+
+    {"chunk_id": "cd_lifetime_happiness_setsuna_0001_c01", "doc_id": "cd_lifetime_happiness_setsuna", "layer": "L1_REALITY", "safety_level": "intimate", "expected_knowledge": "FIRSTHAND", "note": "cd_01一生分の幸せ新婚之夜（intimate硬锁死测试）"},
+    {"chunk_id": "dn_after_festival_30min_0004_c02", "doc_id": "dn_after_festival_30min", "layer": "L1_REALITY", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "dn_02雪菜的三十分钟"},
+
+    {"chunk_id": "coda_kazusa_te_0003_c09", "doc_id": "coda_kazusa_te", "layer": "L2_NIGHTMARE", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda冬马TE雪菜与巴黎戒指"},
+    {"chunk_id": "coda_kazusa_te_0009_c01", "doc_id": "coda_kazusa_te", "layer": "L2_NIGHTMARE", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "Coda冬马TE医院和纱与曜子私谈"},
+    {"chunk_id": "coda_cheating_0005_c02", "doc_id": "coda_cheating", "layer": "L2_NIGHTMARE", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "Coda浮气线春希与和纱独处内省"},
+    {"chunk_id": "coda_ne_0001_c02", "doc_id": "coda_ne", "layer": "L2_NIGHTMARE", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "Coda腰斩线一年后日常任务"},
+    {"chunk_id": "dn_fukudaiten_0010_c18", "doc_id": "dn_fukudaiten", "layer": "L2_NIGHTMARE", "safety_level": "normal", "expected_knowledge": "FIRSTHAND", "note": "dn_07不俱戴天雪菜探望春希"},
+
+    {"chunk_id": "cc_koharu_0018_c11", "doc_id": "cc_koharu", "layer": "L3_EXCLUDED", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "CC小春线春希与小春私谈"},
+    {"chunk_id": "dn_snow_melts_snow_falls_0001_c01", "doc_id": "dn_snow_melts_snow_falls", "layer": "L3_EXCLUDED", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "dn_08雪融雪降和纱两年前往事（必测UNSEEN）"},
+    {"chunk_id": "interview_4gamer_ps3_maruto_0001_c01", "doc_id": "interview_4gamer_ps3_maruto", "layer": "L3_EXCLUDED", "safety_level": "normal", "expected_knowledge": "UNSEEN", "note": "out_of_universe 4Gamer丸户史明访谈（必测UNSEEN）"}
+  ]
+}

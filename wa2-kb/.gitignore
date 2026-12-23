@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+cache/*.jsonl
+cache/*.npz
+cache/*.sqlite
+cache/_agy_workdir/
+dist/
+!cache/pilot_30_ids.json
+!cache/02_chunks_report.md
+!cache/PILOT_30_REPORT.md

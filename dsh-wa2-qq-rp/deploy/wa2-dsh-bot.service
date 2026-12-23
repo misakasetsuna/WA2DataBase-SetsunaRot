@@ -1,0 +1,27 @@
+[Unit]
+Description=WA2 Setsuna QQ RP & Daily Diary Bot (Standalone / DSH Compatible)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/wa2-bot/plugin
+Environment=NODE_ENV=production
+Environment=HOME=/root
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=-/opt/wa2-bot/env/wa2-bot.env
+
+# 默认走纯 Node.js 免宿主独立入口（完全免疫 DSH 版本升级接口变动）
+ExecStart=/usr/bin/node /opt/wa2-bot/plugin/dist/standalone.js
+
+# 如需切换回无头 DSH 宿主模式，注释上方 ExecStart 并启用下方一行：
+# ExecStart=/usr/local/bin/dsh start --headless --plugin /opt/wa2-bot/plugin
+
+Restart=on-failure
+RestartSec=5s
+MemoryMax=800M
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

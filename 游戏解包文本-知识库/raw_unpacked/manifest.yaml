@@ -1,0 +1,374 @@
+schema_version: '1.3'
+project: WHITE ALBUM2 Standard Knowledge Base Raw Corpus
+tier_summary: T1 (游戏主线 + MAS雪菜篇 + 全部10篇官方数字小说均由双包独立字库解包且中日逐行 100% 严格对齐、0 多行合并块); T3
+  (6篇独立广播剧/PTCD + 5篇访谈取自现有文本目录并深度清洗)
+excluded_items:
+- 'Mini After Story 冬马和纱篇 (scgs.pak: 6001.txt..6005.txt) — 按规范直接剔除'
+- 忠犬はご机嫌斜め(冬馬かずさ).txt — 按规范直接剔除
+- 1012_030_2.txt (ck-gal.pak) — 9999.txt 回想模式专用切片，与 1012_030.txt#part2[301:] 323/324
+  行重复，已剔除防 L1 重复入库
+- 'IC/雪菜姬の受难と大臣の恶巧み.txt (原 cd_07) — 与 T1 双语版 dn_06 (scgs.pak: 7000.txt) 实为同篇官方小说旧版手翻副本，已去重剔除'
+documents:
+- doc_id: ic
+  title: IC 序章
+  file: scripts/01_ic.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: IC_2007_Autumn
+  tier: T1
+  has_ja: true
+  scene_count: 56
+  char_count: 218609
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: cc_common
+  title: CC 共通线
+  file: scripts/02_cc_common.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: CC_2010_Autumn_Winter
+  tier: T1
+  has_ja: true
+  scene_count: 26
+  char_count: 197338
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: cc_setsuna
+  title: CC 雪菜线
+  file: scripts/03_cc_setsuna.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: CC_2010_Winter_2011_Spring
+  tier: T1
+  has_ja: true
+  scene_count: 20
+  char_count: 147602
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: cc_koharu
+  title: CC 杉浦小春线
+  file: scripts/04_cc_koharu.jsonl
+  layer: L3_EXCLUDED
+  source_type: game_script
+  timeline_block: CC_IF_Koharu
+  tier: T1
+  has_ja: true
+  scene_count: 33
+  char_count: 145792
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: cc_chiaki
+  title: CC 和泉千晶线（TE+NE）
+  file: scripts/05_cc_chiaki.jsonl
+  layer: L3_EXCLUDED
+  source_type: game_script
+  timeline_block: CC_IF_Chiaki
+  tier: T1
+  has_ja: true
+  scene_count: 24
+  char_count: 141725
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: cc_mari
+  title: CC 风冈麻理线
+  file: scripts/06_cc_mari.jsonl
+  layer: L3_EXCLUDED
+  source_type: game_script
+  timeline_block: CC_IF_Mari
+  tier: T1
+  has_ja: true
+  scene_count: 19
+  char_count: 141075
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: coda_common
+  title: Coda 共通线
+  file: scripts/07_coda_common.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: Coda_2012_Winter_2013_Feb
+  tier: T1
+  has_ja: true
+  scene_count: 37
+  char_count: 243803
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: coda_setsuna_te
+  title: Coda 雪菜 TE
+  file: scripts/08_coda_setsuna_te.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: Coda_2013_Setsuna_TE
+  tier: T1
+  has_ja: true
+  scene_count: 17
+  char_count: 85528
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: coda_kazusa_te
+  title: Coda 冬马 TE
+  file: scripts/09_coda_kazusa_te.jsonl
+  layer: L2_NIGHTMARE
+  source_type: game_script
+  timeline_block: Coda_2013_Kazusa_TE
+  tier: T1
+  has_ja: true
+  scene_count: 13
+  char_count: 92488
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: coda_cheating
+  title: Coda 浮气线
+  file: scripts/10_coda_cheating.jsonl
+  layer: L2_NIGHTMARE
+  source_type: game_script
+  timeline_block: Coda_2013_Cheating
+  tier: T1
+  has_ja: true
+  scene_count: 11
+  char_count: 121385
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: coda_ne
+  title: Coda 腰斩线（NE）
+  file: scripts/11_coda_ne.jsonl
+  layer: L2_NIGHTMARE
+  source_type: game_script
+  timeline_block: Coda_2013_NE
+  tier: T1
+  has_ja: true
+  scene_count: 1
+  char_count: 1567
+  source_origin: WHITE ALBUM2 游戏本体/ck-gal.pak + script.pak
+- doc_id: mas_setsuna
+  title: Mini After Story 小木曾雪菜篇
+  file: scripts/12_mas_setsuna.jsonl
+  layer: L1_REALITY
+  source_type: game_script
+  timeline_block: MAS_2014_Setsuna
+  tier: T1
+  has_ja: true
+  scene_count: 4
+  char_count: 18628
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_idol_who_forgot_song
+  title: 歌を忘れた偶像
+  file: novels_drama/dn_01_idol_who_forgot_song.jsonl
+  layer: L1_REALITY
+  source_type: official_novel
+  timeline_block: IC_to_CC_Bridge
+  tier: T1
+  has_ja: true
+  scene_count: 5
+  char_count: 50239
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_after_festival_30min
+  title: 祭りの後～雪菜の三十分～
+  file: novels_drama/dn_02_after_festival_30min.jsonl
+  layer: L1_REALITY
+  source_type: official_novel
+  timeline_block: IC_Festival_After
+  tier: T1
+  has_ja: true
+  scene_count: 4
+  char_count: 8164
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_his_god_savior
+  title: 彼の神様、あいつの救世主
+  file: novels_drama/dn_03_his_god_savior.jsonl
+  layer: L1_REALITY
+  source_type: official_novel
+  timeline_block: IC_Pre_Festival
+  tier: T1
+  has_ja: true
+  scene_count: 2
+  char_count: 4832
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_unforgettable_love_reached
+  title: 无法传达的爱恋，传达到了
+  file: novels_drama/dn_04_unforgettable_love_reached.jsonl
+  layer: L1_REALITY
+  source_type: official_novel
+  timeline_block: IC_2007_Spring_Autumn
+  tier: T1
+  has_ja: true
+  scene_count: 1
+  char_count: 6356
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_no_longer_wa_season
+  title: もう、ホワイトアルバムの季节じゃない！
+  file: novels_drama/dn_05_no_longer_wa_season.jsonl
+  layer: L3_EXCLUDED
+  source_type: official_novel
+  timeline_block: Post_Coda_Kazusa_TE_After
+  tier: T1
+  has_ja: true
+  scene_count: 1
+  char_count: 5209
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_setsuna_festival_ambassador
+  title: 雪菜姬的受难与大臣的诡计（雪菜姫の受難と大臣の悪巧み / 7000.txt）
+  file: novels_drama/dn_06_setsuna_festival_ambassador.jsonl
+  layer: L1_REALITY
+  source_type: official_novel
+  timeline_block: IC_Pre_Festival
+  tier: T1
+  has_ja: true
+  scene_count: 1
+  char_count: 7306
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_fukudaiten
+  title: 致不共戴天的你 / 不俱戴天
+  file: novels_drama/dn_07_fukudaiten.jsonl
+  layer: L2_NIGHTMARE
+  source_type: official_novel
+  timeline_block: Coda_Cheating_After
+  tier: T1
+  has_ja: true
+  scene_count: 10
+  char_count: 64955
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_snow_melts_snow_falls
+  title: 雪が解け、そして雪が降るまで
+  file: novels_drama/dn_08_snow_melts_snow_falls.jsonl
+  layer: L3_EXCLUDED
+  source_type: official_novel
+  timeline_block: Pre_IC_Kazusa_Past
+  tier: T1
+  has_ja: true
+  scene_count: 5
+  char_count: 49537
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_twinkle_snow
+  title: Twinkle Snow梦想
+  file: novels_drama/dn_09_twinkle_snow.jsonl
+  layer: L3_EXCLUDED
+  source_type: official_novel
+  timeline_block: IF_Twinkle_Snow
+  tier: T1
+  has_ja: true
+  scene_count: 10
+  char_count: 37657
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: dn_koharu_after
+  title: 小春线后日谈
+  file: novels_drama/dn_10_koharu_after.jsonl
+  layer: L3_EXCLUDED
+  source_type: official_novel
+  timeline_block: CC_IF_Koharu_After
+  tier: T1
+  has_ja: true
+  scene_count: 1
+  char_count: 7146
+  source_origin: WHITE ALBUM2 特典合集/scgs.pak + script.pak
+- doc_id: cd_lifetime_happiness_setsuna
+  title: 一生分の幸せ(小木曽雪菜)
+  file: novels_drama/cd_01_lifetime_happiness_setsuna.jsonl
+  layer: L1_REALITY
+  source_type: ptcd
+  timeline_block: Post_Coda_Setsuna_PTCD
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 1008
+  source_origin: 现有文本目录/coda\一生分の幸せ(小木曽雪菜).txt
+- doc_id: cd_before_festival_24h
+  title: 祭りの前～ふたりの24時間～
+  file: novels_drama/cd_02_before_festival_24h.jsonl
+  layer: L1_REALITY
+  source_type: drama_cd
+  timeline_block: IC_Festival_Before
+  tier: T3
+  has_ja: false
+  scene_count: 7
+  char_count: 12331
+  source_origin: 现有文本目录/IC\祭りの前～ふたりの24時間～.txt
+- doc_id: cd_festival_day_under_stage
+  title: 祭りの日～舞台の下の物语～
+  file: novels_drama/cd_03_festival_day_under_stage.jsonl
+  layer: L1_REALITY
+  source_type: drama_cd
+  timeline_block: IC_Festival_Day
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 9402
+  source_origin: 现有文本目录/IC\祭りの日～舞台の下の物语～.txt
+- doc_id: cd_triumph_2days_1night
+  title: 一泊二日の凯旋
+  file: novels_drama/cd_04_triumph_2days_1night.jsonl
+  layer: L1_REALITY
+  source_type: drama_cd
+  timeline_block: CC_Setsuna_Bridge
+  tier: T3
+  has_ja: false
+  scene_count: 4
+  char_count: 8749
+  source_origin: 现有文本目录/CC\一泊二日の凯旋.txt
+- doc_id: cd_houjou_fm_radio
+  title: CC峰城大FM校园广播
+  file: novels_drama/cd_05_houjou_fm_radio.jsonl
+  layer: L1_REALITY
+  source_type: radio_drama
+  timeline_block: CC_Campus_Radio
+  tier: T3
+  has_ja: false
+  scene_count: 3
+  char_count: 1230
+  source_origin: 现有文本目录/CC\CC峰城大FM校园广播部分翻译v1.1.txt
+- doc_id: cd_reunion_atonement_newyear
+  title: 再会と贖罪のニューイヤー
+  file: novels_drama/cd_06_reunion_atonement_newyear.jsonl
+  layer: L3_EXCLUDED
+  source_type: drama_cd
+  timeline_block: IF_Comedy
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 4059
+  source_origin: 现有文本目录/CC\再会と贖罪のニューイヤー　生アフレコドラマCD 翻译（有点恶搞）.txt
+- doc_id: interview_4gamer_ps3_maruto
+  title: 4Gamer PS3版 WA2 丸户史明访谈
+  file: out_of_universe/interview_01_4gamer_ps3_maruto.txt
+  layer: L3_EXCLUDED
+  source_type: interview
+  timeline_block: Out_Of_Universe
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 13401
+  source_origin: 现有文本目录/广播访谈\4gamer的PS3版本WA2的丸户访谈.txt
+- doc_id: interview_anican_free_maruto
+  title: アニカンFREE新刊（12月18日）丸户史明访谈
+  file: out_of_universe/interview_02_anican_free_maruto.txt
+  layer: L3_EXCLUDED
+  source_type: interview
+  timeline_block: Out_Of_Universe
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 3327
+  source_origin: 现有文本目录/广播访谈\アニカンFREE新刊（12月18日）丸戸史明访谈完整翻译.txt
+- doc_id: interview_gemaga_mar_post_release
+  title: ゲーマガ3月号 WA2发售后访谈
+  file: out_of_universe/interview_03_gemaga_mar_post_release.txt
+  layer: L3_EXCLUDED
+  source_type: interview
+  timeline_block: Out_Of_Universe
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 8682
+  source_origin: 现有文本目录/广播访谈\ゲーマガ3月号WA2发售后访谈.txt
+- doc_id: interview_dengeki_ps_nov8
+  title: 电击PS杂志11月8日号 丸户×中村特别访谈
+  file: out_of_universe/interview_04_dengeki_ps_nov8_maruto_nakamura.txt
+  layer: L3_EXCLUDED
+  source_type: interview
+  timeline_block: Out_Of_Universe
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 3962
+  source_origin: 现有文本目录/广播访谈\电击PS杂志11月8日号刊载丸户×中村特别访谈全文翻译.txt
+- doc_id: interview_dengeki_ps_aug30
+  title: 电击PS杂志8月30日刊载 WA2 PS3版下川社长专访
+  file: out_of_universe/interview_05_dengeki_ps_aug30_shimokawa.txt
+  layer: L3_EXCLUDED
+  source_type: interview
+  timeline_block: Out_Of_Universe
+  tier: T3
+  has_ja: false
+  scene_count: 1
+  char_count: 3107
+  source_origin: 现有文本目录/广播访谈\电击PS杂志8月30日刊载WA2 PS3版下川社长专访.txt

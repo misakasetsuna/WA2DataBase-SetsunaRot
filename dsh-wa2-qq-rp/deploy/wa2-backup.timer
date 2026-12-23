@@ -1,0 +1,10 @@
+[Unit]
+Description=Run WA2 Setsuna Bot Hot Backup Daily at 04:30 Asia/Shanghai (20:30 UTC)
+
+[Timer]
+OnCalendar=*-*-* 20:30:00 UTC
+Persistent=true
+Unit=wa2-backup.service
+
+[Install]
+WantedBy=timers.target

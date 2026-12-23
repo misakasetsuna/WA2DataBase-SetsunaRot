@@ -1,0 +1,8 @@
+[Unit]
+Description=WA2 Setsuna Bot Daily Online Hot Backup
+After=local-fs.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-/opt/wa2-bot/env/wa2-bot.env
+ExecStart=/bin/bash /opt/wa2-bot/plugin/deploy/backup_wa2_state.sh

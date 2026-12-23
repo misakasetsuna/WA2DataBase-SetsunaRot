@@ -1,0 +1,112 @@
+# dsh-wa2-qq-rp 配置文件（示例）
+owner_qq: "100000001"
+phase4_enabled: false
+allowed_groups: []
+
+# 只读挂载 WA2 知识库（正式打包完成后改为 ../wa2-kb/dist/wa2_kb.sqlite）
+kb_sqlite_path: "../wa2-kb/cache/smoke_pilot.sqlite"
+
+# 独立动态状态库路径（绝对路径或相对本插件目录）
+state_db_path: "./data/wa2_state.sqlite"
+
+transport:
+  mode: "local_mock" # local_mock | onebot_ws
+  local_mock:
+    http_enabled: false
+    http_port: 18790
+  onebot_ws:
+    host: "127.0.0.1"
+    port: 33180           # 独立高位端口，严禁绑定 443
+    path: "/onebot/v11/ws"
+    bearer_token: "CHANGE_ME_STRONG_TOKEN"
+    tls_cert_path: ""     # 生产填 /opt/wa2-bot/tls/server.crt
+    tls_key_path: ""      # 生产填 /opt/wa2-bot/tls/server.key
+    heartbeat_interval_ms: 15000
+    offline_alert_ms: 300000
+
+web:
+  enabled: false
+  host: "127.0.0.1"
+  port: 33181             # 独立高位端口，严禁绑定 443
+  tls_cert_path: ""
+  tls_key_path: ""
+  auth_token: "CHANGE_ME_DIARY_BEARER_TOKEN"
+  login_password: "CHANGE_ME_DIARY_PASSWORD"
+  backup_latest_path: "./data/wa2_memory_latest.tar.gz"
+  max_failed_attempts: 5
+  lockout_ms: 900000
+
+gateway:
+  debounce_ms: 4000       # 3000 - 5000ms
+  max_window_ms: 12000    # 最长强制封窗 12s
+  qa_ttl_ms: 900000       # /qa 15 分钟自动过期
+  group_ring_buffer_size: 45 # 40 - 50 条内存环形缓冲
+
+vision:
+  base_url: ""            # 留空自动回退复用 embedding.base_url / EMBED_BASE_URL（硅基流动）
+  api_key: ""             # 留空自动回退复用 embedding.api_key / EMBED_API_KEY
+  api_key_env: "VISION_API_KEY"
+  model: "Qwen/Qwen3-VL-8B-Instruct"
+  timeout_ms: 15000
+  fallback_caption: "[发了一张图片，暂未加载出来]"
+
+embedding:
+  base_url: ""
+  api_key: ""
+  api_key_env: "EMBED_API_KEY"
+  model: "BAAI/bge-m3"
+
+router:
+  base_url: "https://api.deepseek.com/v1"
+  api_key_env: "DEEPSEEK_API_KEY"
+  model: "deepseek-chat"
+  timeout_ms: 15000
+
+sticky:
+  default_turns: 5        # 4 - 6 轮
+  max_scenes: 3
+  max_lorebooks: 4
+
+agy:
+  mode: "mock"            # mock | cli
+  model: "gemini-4-neon-medium"          # owner_private 私聊 RP 模型
+  group_model: "gemini-4-hydrogen-medium" # group_rp 白名单群聊 RP 模型
+  diary_model: "gemini-4-neon-medium"    # 每日伪日记模型
+  empty_cwd: "./data/agy_empty_cwd"
+  session_reuse_enabled: true
+  max_reuse_gap_minutes: 360             # 默认 360 分钟（6 小时）长周期连续会话
+  max_reuse_turns: 25                    # 默认 25 轮自动压缩换档（5-50）
+  print_timeout_sec: 60
+
+nightmare:
+  prob_rel0: 0.05
+  prob_rel1: 0.15
+  prob_rel2: 0.6
+
+group_daily_agy_limit: 50
+
+stickers:
+  dir: "./data/stickers"
+  trigger_prob: 0.2
+
+diary:
+  dir: "./data/diaries"
+  min_turns: 3
+  append_min_turns: 4
+  include_setsuna_note: true
+
+memory:
+  window_turns: 12
+  compress_threshold_turns: 12
+
+reminders:
+  poll_interval_ms: 30000
+
+bangumi:
+  access_token: ""                    # 建议留空并改用环境变量 BANGUMI_ACCESS_TOKEN（绝不经网页暴露）
+  access_token_env: "BANGUMI_ACCESS_TOKEN"
+  base_url: "https://api.bgm.tv/v0"
+  timeout_ms: 10000
+
+audit:
+  retention_days: 30

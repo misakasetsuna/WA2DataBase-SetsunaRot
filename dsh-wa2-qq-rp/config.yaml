@@ -1,0 +1,141 @@
+owner_qq: "100000001"
+phase4_enabled: false
+allowed_groups: []
+
+kb_sqlite_path: "../wa2-kb/cache/smoke_pilot.sqlite"
+state_db_path: "./data/wa2_state.sqlite"
+
+transport:
+  mode: "local_mock"
+  local_mock:
+    http_enabled: false
+    http_port: 18790
+  onebot_ws:
+    host: "127.0.0.1"
+    port: 33180
+    path: "/onebot/v11/ws"
+    bearer_token: ""
+    tls_cert_path: ""
+    tls_key_path: ""
+    heartbeat_interval_ms: 15000
+    offline_alert_ms: 300000
+
+web:
+  enabled: false
+  host: "127.0.0.1"
+  port: 33181
+  tls_cert_path: ""
+  tls_key_path: ""
+  auth_token: ""
+  login_password: ""
+  backup_latest_path: "./data/wa2_memory_latest.tar.gz"
+  max_failed_attempts: 5
+  lockout_ms: 900000
+
+gateway:
+  debounce_ms: 4000
+  max_window_ms: 12000
+  qa_ttl_ms: 900000
+  group_ring_buffer_size: 45
+
+vision:
+  base_url: ""
+  api_key: ""
+  api_key_env: "VISION_API_KEY"
+  model: "Qwen/Qwen3-VL-8B-Instruct"
+  timeout_ms: 15000
+  fallback_caption: "[发了一张图片，暂未加载出来]"
+  enabled: true
+
+embedding:
+  base_url: ""
+  api_key: ""
+  api_key_env: "EMBED_API_KEY"
+  model: "BAAI/bge-m3"
+
+router:
+  base_url: "https://api.deepseek.com/v1"
+  api_key_env: "DEEPSEEK_API_KEY"
+  model: "deepseek-chat"
+  timeout_ms: 15000
+
+sticky:
+  default_turns: 5
+  max_scenes: 3
+  max_lorebooks: 4
+
+agy:
+  mode: "mock"
+  model: "gemini-4-neon-medium"
+  group_model: "gemini-4-hydrogen-medium"
+  diary_model: "gemini-4-neon-medium"
+  empty_cwd: "./data/agy_empty_cwd"
+  session_reuse_enabled: true
+  max_reuse_gap_minutes: 360
+  max_reuse_turns: 25
+  print_timeout_sec: 60
+  low_quota_alert_percent: 10
+  max_reuse_gap_ms: 21600000
+
+nightmare:
+  prob_rel0: 0.05
+  prob_rel1: 0.15
+  prob_rel2: 0.6
+
+group_daily_agy_limit: 50
+
+stickers:
+  dir: "./data/stickers"
+  trigger_prob: 0.2
+  enabled: true
+
+diary:
+  dir: "./data/diaries"
+  min_turns: 3
+  append_min_turns: 4
+  auto_goodnight_enabled: true
+  fallback_hour_cst: 4
+  include_setsuna_note: false
+
+memory:
+  window_turns: 12
+  compress_threshold_turns: 12
+
+reminders:
+  poll_interval_ms: 30000
+
+audit:
+  retention_days: 30
+alerts:
+  edge_offline_minutes: 5
+postcheck:
+  forbid_haruki_in_private: true
+persona:
+  custom_nickname: ""
+  private_extra_prompt: ""
+  group_extra_prompt: ""
+owner_tools:
+  web_search_enabled: true
+  reminders_enabled: true
+  url_reader_enabled: true
+delivery:
+  split_enabled: true
+  delay_scale: 1
+  qq_face_enabled: true
+prompt:
+  max_tokens: 8000
+  recent_window_turns: 12
+retrieval:
+  lorebook_budget_tokens: 450
+  scene_top_k: 2
+  vector_enabled: true
+phase4:
+  wake_prefixes:
+    - "/rp "
+    - "#雪菜 "
+  group_qa_enabled: true
+  group_stickers_enabled: true
+  group_nightmare_enabled: true
+  group_rp_cooldown_sec: 8
+  group_qa_cooldown_sec: 15
+  group_context_messages: 20
