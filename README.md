@@ -13,11 +13,6 @@
 > 
 > 所有源码已给出，可自行魔改。
 
-文本解包自：
-
-https://tieba.baidu.com/p/11297240120?fr=frs
-
-BV1TJCXzpEck
 
 ## 目录结构
 
